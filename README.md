@@ -23,7 +23,7 @@ The mod provides several startup settings to customize gameplay:
 - **Items per craft**: Number of terraforming items produced per craft (1-1000)
 - **Time per craft**: Crafting time in ticks (1-3600 ticks)
 - **Fluid per terraforming item**: Amount of fluid required to craft one terraforming item for normal tiles (default: 1000)
-- **Fluid per deep terraforming item**: Amount of fluid required to craft one terraforming item for deep tiles like deepwater and lava-hot (default: 2000)
+- **Fluid per deep terraforming item**: Amount of fluid required to craft one terraforming item for deep tiles like deepwater and lava-hot (default: 5000)
 - **Waterfillable tiles**: Allow players to convert fluid tiles back to land tiles
 
 ## Supported Fluid Tiles
