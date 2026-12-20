@@ -13,7 +13,7 @@
 |------|---------|
 | `data.lua` | Entry point; registers recipe category and item subgroup |
 | `data-updates.lua` | Modifies entity collision based on waterfillable setting |
-| `data-final-fixes.lua` | Applies difficulty settings and unlocks recipes via tech |
+| `data-final-fixes.lua` | Applies recipe settings and unlocks recipes via tech |
 
 ## Prototype Files
 

@@ -141,5 +141,5 @@ for tile_name, tile in pairs(data.raw.tile) do
 end
 
 -- Return the list of generated recipes
--- Used by data-final-fixes.lua to apply difficulty-based modifications and recipe configurations
+-- Used by data-final-fixes.lua to apply recipe configurations
 return recipes

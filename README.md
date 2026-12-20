@@ -8,7 +8,7 @@ A Factorio mod that adds placeable fluid tiles for all planets, including Space 
 - **Multi-fluid support**: Creates terraforming items for water, oil, lava, and ammonia tiles
 - **Deep tile cost**: Deep water, deep oil, and hot lava require different amounts of fluid (configurable)
 - **Research-based**: All recipes are locked behind research per planet, or immediately available if research is disabled
-- **Highly configurable**: Adjust recipe difficulty, crafting time, item yields, and more via startup settings
+- **Highly configurable**: Adjust crafting time, item yields, fluid costs, and more via startup settings
 
 ## Runtime Settings
 
@@ -20,7 +20,6 @@ A Factorio mod that adds placeable fluid tiles for all planets, including Space 
 The mod provides several startup settings to customize gameplay:
 
 - **Require research**: Whether terraforming recipes must be researched before use
-- **Recipe difficulty**: Choose between peaceful, normal, and hard recipe variants
 - **Items per craft**: Number of terraforming items produced per craft (1-1000)
 - **Time per craft**: Crafting time in ticks (1-3600 ticks)
 - **Fluid per terraforming item**: Amount of fluid required to craft one terraforming item for normal tiles (default: 1000)

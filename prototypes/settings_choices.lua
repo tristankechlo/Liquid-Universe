@@ -1,9 +1,4 @@
 return {
-	recipe_difficulty = {
-		easy = "Easy",
-		normal = "Normal",
-		hard = "Hard",
-	},
 	waterfillable = {
 		none = "None",
 		generated = "Generated",

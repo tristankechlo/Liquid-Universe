@@ -1,21 +1,11 @@
--- Apply recipe configuration and difficulty settings to terraforming recipes
-local choices = require("prototypes.settings_choices")
+-- Apply recipe configuration to terraforming recipes
 local config_module = require("prototypes.configuration")
 local config = config_module.by_tile
 local terraforming_items = require("prototypes.item_recipe")
 
--- Iterate through each terraforming recipe and apply difficulty-based modifications
+-- Iterate through each terraforming recipe and apply configuration
 for _, terraforming in pairs(terraforming_items) do
   local recipe = data.raw.recipe[terraforming.name]
-  local difficulty = settings.startup["liquid-universe-recipe-difficulty"].value
-  -- Add difficulty-based ingredients based on game difficulty setting
-  if difficulty == choices.recipe_difficulty.normal then
-    table.insert(recipe.ingredients, { type = "item", name = "explosives", amount = 1 })
-  elseif difficulty == choices.recipe_difficulty.hard then
-    -- Hard mode requires more expensive ingredients
-    table.insert(recipe.ingredients, { type = "item", name = "explosives", amount = 10 })
-    table.insert(recipe.ingredients, { type = "item", name = "processing-unit", amount = 1 })
-  end
   -- Configure output amount and production time from settings
   recipe.results[1].amount = settings.startup["liquid-universe-items-per-craft"].value
   recipe.energy_required = settings.startup["liquid-universe-time-per-craft"].value

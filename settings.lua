@@ -11,14 +11,6 @@ data:extend({
 	},
 	{
 		type = "string-setting",
-		name = "liquid-universe-recipe-difficulty",
-		setting_type = "startup",
-		default_value = choices.recipe_difficulty.normal,
-		allowed_values = choices.recipe_difficulty,
-		order = "c-a",
-	},
-	{
-		type = "string-setting",
 		name = "liquid-universe-waterfillable",
 		setting_type = "startup",
 		default_value = choices.waterfillable.none,
