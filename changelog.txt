@@ -1,0 +1,7 @@
+---------------------------------------------------------------------------------------------------
+Version: 1.0.0
+Date: 2026-12-04
+  Major features:
+    - Initial release of Liquid Universe mod
+    - Multi-planet support: Nauvis, Gleba, Fulgora, Aquilo, and Vulcanus
+    - Placeable fluid tiles for water, oil, lava, and ammonia

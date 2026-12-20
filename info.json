@@ -1,0 +1,14 @@
+{
+	"name": "liquid-universe",
+	"title": "Liquid Universe",
+	"description": "Placeable fluid tiles for all planets. Create water, lava, oil, and ammonia landscapes.",
+	"version": "1.0.0",
+	"factorio_version": "2.1",
+	"author": "tristankechlo",
+	"contact": "https://github.com/tristankechlo/Liquid-Universe",
+	"homepage": "https://github.com/tristankechlo/Liquid-Universe",
+	"dependencies": [
+		"base >= 2.1",
+		"? space-age"
+	]
+}
